@@ -1,0 +1,9 @@
+START
+DATA "sample/students.csv"
+FEATURES attendance, reading_hours
+TARGET performance
+MODEL RANDOM_FOREST
+TRAIN
+PREDICT
+EVALUATE
+END

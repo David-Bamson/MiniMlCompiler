@@ -1,0 +1,9 @@
+START
+DATA "sample/students.csv"
+FEATURES attendance, reading_hours
+TARGET performance
+MODEL DECISION_TREE
+TRAIN
+PREDICT
+EVALUATE
+END
